@@ -1,4 +1,4 @@
-# CephaloMod - OBody Distribution (v1.1)
+# CephaloMod - OBody Distribution (v1.2)
 
 ## OVERVIEW
 Combination of curated bodyslide presets for female and male bodies.
@@ -207,6 +207,15 @@ Building Base Bodies
 > choosing to not use OBody.
 
 Batch Building Outfits
+
+Some BodySlide files come with a grouping for their meshes; for example,  Sons
+of Skyrim or Southbound Scouts. You can choose these groups to filter exactly
+those meshes. This is handy after you have added new armors/clothes and you can
+build just those meshes right away.  
+Not every armor/clothing mod comes with BodySlide files, and not every BodySlide
+mod comes with grouping. If there is grouping, awesome, otherwise you will need
+to manually filter for your meshes.
+
 1. Select **Choose Groups** from the *Filter groups...* section
 
 2. Select one or more groups you want to filter
@@ -396,10 +405,18 @@ Pat yourself on the back, you have made it to the end. 🎉🎉
 You should now be able to launch the game, walk around and check out OBody being
 distributed to the NPCs.
 
-
 If you have questions, ask for assistance in the `#bottlerim-modifications`
 channel in Discord.
 
+> 🦑 One last caveat, if an NPC appears to *not* be changing with a preset, this
+> means that there is a missing BodySlide file for that armor/clothing. Case in
+> point, the Kvetchi Mercenary Set does not have bodyslide files.
+>
+> There *are* BodySlide files for these armors on Nexus. I was planning on
+> having you download them all, but that was going to get into the weeds, and is
+> more a BodySlide guide and not an OBody guide.
+>
+> Hint: If you look at the raw code for this wiki, check the RESOURCES section.
 
 
 ## RESOURCES
@@ -500,6 +517,9 @@ Player Exclusive Presets (Female/Male)
 ---
 
 ## CHANGELOG
+- v1.2 (12.07.2025)
+  - reworded some things for clarity on batch building
+  - 
 - v1.1 (12.06.2025)
   - updated for v1.1.1 of Et'Ada
 - v1.0 (12.05.2025)
@@ -543,11 +563,4 @@ CBBE 3BA -----------------------------------------------------
 "CBBE Strong"       |           DLF     IMP     NRD ORC
 "CBBE Vanilla"      |   
 ```
-
-
-
-<!-- "OutfitTesting" -->
-<!-- "[Dint999] SSE First CBBE Body Physics" -->
-
-
 
