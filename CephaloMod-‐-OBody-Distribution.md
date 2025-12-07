@@ -1,12 +1,12 @@
-# CephaloMod - Obody Distribution (v1.1)
+# CephaloMod - OBody Distribution (v1.1)
 
 ## OVERVIEW
 Combination of curated bodyslide presets for female and male bodies.
 
 
 ## DETAILS
-So, you don't want to be a *nObody*, would rather be a *sOmebody*, and you miss
-*Obody*? Miss seeing the beefy hunks looking good next to the foxy ladies?
+So, you don't want to be a *nOBody*, would rather be a *sOmeBody*, and you miss
+*OBody*? Miss seeing the beefy hunks looking good next to the foxy ladies?
 
 We are here to help.
 
@@ -29,7 +29,7 @@ to the player. This was done for a few of reasons.
 3. Make **you**, the main character, **feel unique** and not just another copy.
 
 This guide will walk the user through re-downloading HIMBO, generate bodyslide
-outputs, configure Obody distribution, and make Skyrim look fabalous again.
+outputs, configure OBody distribution, and make Skyrim look fabulous again.
 
 > 🦑 Before anyone gets their knickers in a twist, yes, we are adding TNG. No
 > we are not going to have sausage sticks swinging around. Just like for the
@@ -228,13 +228,13 @@ Batch Building Outfits
 > 1. Clear all filters
 > 2. Set preset to `- Zeroed Sliders -` for CBBE 3BA
 > 3. Batch build *everything*
-> 4. Enter "HIMBO" in the *Filter outfits...* dialouge box
+> 4. Enter "HIMBO" in the *Filter outfits...* dialogue box
 > 5. Set preset to `HIMBO Zero for OBody` for HIMBO
 > 6. Batch build *everything*
 >
 > This will build everything with CBBE 3BA sliders, even the male/HIMBO gear,
 > which will be messed up. Then the second pass covers just the HIMBO stuff and
-> will overwrite the meshes that we did wtih the 3BA preset.  
+> will overwrite the meshes that we did with the 3BA preset.  
 > It just works.
 
 Once BodySlide is complete, it will prompt that "All sets processed successfully!"  
@@ -252,7 +252,7 @@ Finally, we are at the step everyone was here for.
 
 2. **INSTALL** `OBody Next Generation` in the new `OBody` separator
 
-3. **INSTALL** all the presets listed in Resouces below
+3. **INSTALL** all the presets listed in RESOURCES below
    * When installing `OBodies`, set Main: **Only Presets**
    * When installing `OWBody` presets, you can merge them into a single mod
 
@@ -499,7 +499,7 @@ Player Exclusive Presets (Female/Male)
 
 ---
 
-## Changelog
+## CHANGELOG
 - v1.1 (12.06.2025)
   - updated for v1.1.1 of Et'Ada
 - v1.0 (12.05.2025)
@@ -508,7 +508,7 @@ Player Exclusive Presets (Female/Male)
 
 ---
 
-## Default Distribution
+## DEFAULT PRESET DISTRIBUTION
 
 ```
 Presets                 Races
@@ -546,9 +546,8 @@ CBBE 3BA -----------------------------------------------------
 
 
 
-"OutfitTesting"
-
-"[Dint999] SSE First CBBE Body Physics"
+<!-- "OutfitTesting" -->
+<!-- "[Dint999] SSE First CBBE Body Physics" -->
 
 
 
