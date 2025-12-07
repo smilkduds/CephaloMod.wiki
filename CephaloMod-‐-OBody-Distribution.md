@@ -32,8 +32,8 @@ This guide will walk the user through re-downloading HIMBO, generate bodyslide
 outputs, configure Obody distribution, and make Skyrim look fabalous again.
 
 > 🦑 Before anyone gets their knickers in a twist, yes, we are adding TNG. No
-> we are not going to have sausages swinging around. Just like for the ladies,
-> we will be keeping it all PG-13 here.  
+> we are not going to have sausage sticks swinging around. Just like for the
+> ladies, we will be keeping it all PG-13 here.  
 > If you are wanting an '*after dark*' version, it can be arranged, but it is
 > not the focus of this guide.
 
