@@ -423,7 +423,6 @@ channel in Discord.
 
 Body Dependencies
 - [OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016?tab=files&file_id=681716)
-<!-- - *(optional)* [Petite to Plenty](https://www.nexusmods.com/skyrimspecialedition/mods/82745?tab=files&file_id=514357) -->
 
 Bodies (Females)
 - *(optional)* [Female Hands Redone](https://www.nexusmods.com/skyrimspecialedition/mods/90713?tab=files&file_id=390469) + [3BA Patch](https://www.nexusmods.com/skyrimspecialedition/mods/90713?tab=files&file_id=397409)
