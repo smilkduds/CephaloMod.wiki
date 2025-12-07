@@ -254,7 +254,7 @@ the outputs, just re-run it again, that will usually fix the issue.
 > post about it in the BottleRim Support channel and make sure to ping me,
 > @Cephalopod.
 
-### 5. Installing OBody
+### 5. Install OBody
 Finally, we are at the step everyone was here for.
 
 1. **CREATE** a new separator *above* `Overlays` called "OBody"
