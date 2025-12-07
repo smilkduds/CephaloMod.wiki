@@ -519,7 +519,6 @@ Player Exclusive Presets (Female/Male)
 ## CHANGELOG
 - v1.2 (12.07.2025)
   - reworded some things for clarity on batch building
-  - 
 - v1.1 (12.06.2025)
   - updated for v1.1.1 of Et'Ada
 - v1.0 (12.05.2025)
